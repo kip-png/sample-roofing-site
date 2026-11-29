@@ -27,47 +27,39 @@
   </div>
 </header>
 <main id="main">
-<!-- ScrollCraft 3-Act Photographic Opening -->
-<section class="wx-act" data-sc-act="pin" data-sc-span="2.0" data-sc-drift="#0b0f14">
-  <div data-sc-stage>
-    <img class="wx-photo" src="assets/photos/01-roofline.webp" alt="North Alabama brick craftsman home with dark architectural charcoal shingles">
-    <div class="wx-scrim-bl"></div>
-    <div class="wx-copy" data-sc-cue="0 0.85 0">
-      <p class="wx-kicker">Huntsville · Madison · Limestone County</p>
-      <h1 class="wx-h1" data-sc-kinetic="lines">A straight answer<br>about your roof.</h1>
-      <p class="wx-sub">We climb the whole roof, photograph what matters, and tell you plainly what needs work and what does not.</p>
-      <div class="wx-actions">
-        <a class="btn btn-primary" href="#book">Book a free inspection</a>
-        <a class="btn btn-ghost" href="estimate.html">30-second price estimate</a>
+<!-- Real-Time 3D Scroll-Assembling Premium Roof (Three.js) -->
+<section class="ra-runway" id="roof-assembly" aria-label="Interactive 3D premium roof assembly">
+  <div class="ra-sticky">
+    <canvas id="roof-canvas" aria-label="Interactive 3D house roof assembling layer by layer as you scroll"></canvas>
+    <div class="ra-bar-track" aria-hidden="true"><div class="ra-bar-fill" id="ra-prog"></div></div>
+
+    <div class="ra-hud-top">
+      <span class="ra-pill" id="ra-num">00 / 07</span>
+      <button type="button" class="ra-explode-btn" id="ra-explode" aria-pressed="false">Explode All 7 Layers</button>
+    </div>
+
+    <aside class="ra-card" aria-live="polite">
+      <p class="ra-spec" id="ra-spec">Pre-Install · Exposed Rafters</p>
+      <h1 class="ra-title" id="ra-title">Every great roof starts with bare framing.</h1>
+      <p class="ra-body" id="ra-body">Scroll down to assemble a FORTIFIED-grade residential roof layer by layer, from bare rafters to baffled ridge ventilation.</p>
+      <div class="ra-card-actions">
+        <a class="btn btn-primary btn-sm" href="#book">Book Free Inspection</a>
+        <a class="btn btn-ghost btn-sm" href="estimate.html">30-Second Estimate</a>
       </div>
-    </div>
-  </div>
-</section>
+    </aside>
 
-<section class="wx-act" data-sc-act="pin" data-sc-span="2.1" data-sc-drift="#0f141b">
-  <div data-sc-stage>
-    <img class="wx-photo" src="assets/photos/01-roofline.webp" alt="" style="filter:brightness(0.45)">
-    <figure class="wx-wipe" data-sc-reveal="up" data-sc-reveal-at="0.06 0.48">
-      <img src="assets/photos/02-flashing.webp" alt="Roofer inspecting rain-beaded copper chimney flashing on charcoal shingles">
-    </figure>
-    <div class="wx-scrim-left"></div>
-    <div class="wx-copy wx-copy--mid" data-sc-cue="0.28 0.92">
-      <h2 class="wx-h2">Most leaks start at<br>the metal, not the shingle.</h2>
-      <p class="wx-sub">Valleys, pipe boots, chimney counter-flashing, and ridge vents get checked up close and photographed before anyone talks replacement.</p>
-    </div>
-  </div>
-</section>
+    <nav class="ra-rail" aria-label="Jump to roof layer">
+      <button type="button" data-ra-step="0" aria-current="step"><span>00</span><b>Frame</b></button>
+      <button type="button" data-ra-step="1"><span>01</span><b>Decking</b></button>
+      <button type="button" data-ra-step="2"><span>02</span><b>Ice &amp; Water</b></button>
+      <button type="button" data-ra-step="3"><span>03</span><b>Synthetic</b></button>
+      <button type="button" data-ra-step="4"><span>04</span><b>Flashing</b></button>
+      <button type="button" data-ra-step="5"><span>05</span><b>Starter</b></button>
+      <button type="button" data-ra-step="6"><span>06</span><b>Shingles</b></button>
+      <button type="button" data-ra-step="7"><span>07</span><b>Ridge Vent</b></button>
+    </nav>
 
-<section class="wx-act" data-sc-act="pin" data-sc-span="1.9" data-sc-drift="#0b0f14">
-  <div data-sc-stage>
-    <figure class="wx-wipe" data-sc-reveal="left" data-sc-reveal-at="0.06 0.48">
-      <img src="assets/photos/03-dusk.webp" alt="Newly replaced dark charcoal architectural roof and copper porch metal at twilight">
-    </figure>
-    <div class="wx-scrim-bl"></div>
-    <div class="wx-copy" data-sc-cue="0.28">
-      <h2 class="wx-h2">Written line by line.<br>Zero door-step pressure.</h2>
-      <p class="wx-sub">Book your inspection window right below, or open the Owner View to see how our office reviews every AI-drafted text and quote before it sends.</p>
-    </div>
+    <span class="ra-drag-hint">Drag 3D view to orbit · Scroll to assemble</span>
   </div>
 </section>
 
@@ -377,8 +369,8 @@
   <a class="ab-text" href="sms:+12565550142"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>Text</a>
   <a class="ab-book" href="#book"><svg class="icon" aria-hidden="true"><use href="#i-calendar-event"/></svg>Book inspection</a>
 </nav>
-<script src="assets/engine/scrollcraft.js"></script>
-<script>ScrollCraft.mount(document.body);</script>
+<script src="assets/vendor/three.min.js"></script>
+<script src="assets/roof-3d.js"></script>
 <script src="assets/site.js"></script>
 <script src="assets/booking.js"></script>
 </body>

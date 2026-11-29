@@ -8,6 +8,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#2b3039">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/engine/scrollcraft.css">
 <link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
@@ -26,11 +27,55 @@
   </div>
 </header>
 <main id="main">
+<!-- ScrollCraft 3-Act Photographic Opening -->
+<section class="wx-act" data-sc-act="pin" data-sc-span="2.0" data-sc-drift="#0b0f14">
+  <div data-sc-stage>
+    <img class="wx-photo" src="assets/photos/01-roofline.webp" alt="North Alabama brick craftsman home with dark architectural charcoal shingles">
+    <div class="wx-scrim-bl"></div>
+    <div class="wx-copy" data-sc-cue="0 0.85 0">
+      <p class="wx-kicker">Huntsville · Madison · Limestone County</p>
+      <h1 class="wx-h1" data-sc-kinetic="lines">A straight answer<br>about your roof.</h1>
+      <p class="wx-sub">We climb the whole roof, photograph what matters, and tell you plainly what needs work and what does not.</p>
+      <div class="wx-actions">
+        <a class="btn btn-primary" href="#book">Book a free inspection</a>
+        <a class="btn btn-ghost" href="estimate.html">30-second price estimate</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wx-act" data-sc-act="pin" data-sc-span="2.1" data-sc-drift="#0f141b">
+  <div data-sc-stage>
+    <img class="wx-photo" src="assets/photos/01-roofline.webp" alt="" style="filter:brightness(0.45)">
+    <figure class="wx-wipe" data-sc-reveal="up" data-sc-reveal-at="0.06 0.48">
+      <img src="assets/photos/02-flashing.webp" alt="Roofer inspecting rain-beaded copper chimney flashing on charcoal shingles">
+    </figure>
+    <div class="wx-scrim-left"></div>
+    <div class="wx-copy wx-copy--mid" data-sc-cue="0.28 0.92">
+      <h2 class="wx-h2">Most leaks start at<br>the metal, not the shingle.</h2>
+      <p class="wx-sub">Valleys, pipe boots, chimney counter-flashing, and ridge vents get checked up close and photographed before anyone talks replacement.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wx-act" data-sc-act="pin" data-sc-span="1.9" data-sc-drift="#0b0f14">
+  <div data-sc-stage>
+    <figure class="wx-wipe" data-sc-reveal="left" data-sc-reveal-at="0.06 0.48">
+      <img src="assets/photos/03-dusk.webp" alt="Newly replaced dark charcoal architectural roof and copper porch metal at twilight">
+    </figure>
+    <div class="wx-scrim-bl"></div>
+    <div class="wx-copy" data-sc-cue="0.28">
+      <h2 class="wx-h2">Written line by line.<br>Zero door-step pressure.</h2>
+      <p class="wx-sub">Book your inspection window right below, or open the Owner View to see how our office reviews every AI-drafted text and quote before it sends.</p>
+    </div>
+  </div>
+</section>
+
 <section class="hero" aria-labelledby="hero-title">
   <div class="hero-roof" aria-hidden="true"></div>
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <h1 id="hero-title">A straight answer about your roof, free.</h1>
+      <h2 id="hero-title">Book your inspection in about a minute.</h2>
       <p class="lede">Book an inspection online in about a minute. We check the whole roof, take photos, and tell you what it needs and what it doesn't.</p>
       <div class="talk">
         <div class="talk-row"><svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg><div><a href="tel:+12565550142">(256) 555-0142</a><small>Rather talk? A person answers the phone.</small></div></div>
@@ -332,6 +377,8 @@
   <a class="ab-text" href="sms:+12565550142"><svg class="icon" aria-hidden="true"><use href="#i-message"/></svg>Text</a>
   <a class="ab-book" href="#book"><svg class="icon" aria-hidden="true"><use href="#i-calendar-event"/></svg>Book inspection</a>
 </nav>
+<script src="assets/engine/scrollcraft.js"></script>
+<script>ScrollCraft.mount(document.body);</script>
 <script src="assets/site.js"></script>
 <script src="assets/booking.js"></script>
 </body>

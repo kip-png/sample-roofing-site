@@ -35,13 +35,16 @@
 
     <div class="ra-hud-top">
       <span class="ra-pill" id="ra-num">00 / 07</span>
-      <button type="button" class="ra-explode-btn" id="ra-explode" aria-pressed="false">Explode All 7 Layers</button>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <button type="button" class="ra-explode-btn" id="ra-light" aria-pressed="false" style="border-color:var(--c-line-strong)">Daylight View</button>
+        <button type="button" class="ra-explode-btn" id="ra-explode" aria-pressed="false">Explode All 7 Layers</button>
+      </div>
     </div>
 
     <aside class="ra-card" aria-live="polite">
-      <p class="ra-spec" id="ra-spec">Pre-Install · Exposed Rafters</p>
-      <h1 class="ra-title" id="ra-title">Every great roof starts with bare framing.</h1>
-      <p class="ra-body" id="ra-body">Scroll down to assemble a FORTIFIED-grade residential roof layer by layer, from bare rafters to baffled ridge ventilation.</p>
+      <p class="ra-spec" id="ra-spec">Before · Storm-Damaged &amp; Leaking</p>
+      <h1 class="ra-title" id="ra-title">Start by tearing the old roof off.</h1>
+      <p class="ra-body" id="ra-body">Curled tabs, moss streaks, rusted flashing, and a sagging gutter. Scroll down to blast the old roof clear down to bare framing and build it right.</p>
       <div class="ra-card-actions">
         <a class="btn btn-primary btn-sm" href="#book">Book Free Inspection</a>
         <a class="btn btn-ghost btn-sm" href="estimate.html">30-Second Estimate</a>
@@ -49,7 +52,7 @@
     </aside>
 
     <nav class="ra-rail" aria-label="Jump to roof layer">
-      <button type="button" data-ra-step="0" aria-current="step"><span>00</span><b>Frame</b></button>
+      <button type="button" data-ra-step="0" aria-current="step"><span>00</span><b>Tear-Off</b></button>
       <button type="button" data-ra-step="1"><span>01</span><b>Decking</b></button>
       <button type="button" data-ra-step="2"><span>02</span><b>Ice &amp; Water</b></button>
       <button type="button" data-ra-step="3"><span>03</span><b>Synthetic</b></button>

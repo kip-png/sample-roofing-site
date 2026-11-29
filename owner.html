@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Owner view (demo) | Wexley Roofing (sample site)</title>
+<meta name="description" content="Demonstration of what a roofing office sees when an online booking arrives: drafted confirmation text, drafted quote and a follow-up reminder, each waiting for a person to approve.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#2b3039">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><symbol id="i-alert-triangle" viewBox="0 0 24 24"><path d="M12 9v4" /><path d="M10.363 3.591l-8.106 13.534a1.914 1.914 0 0 0 1.636 2.871h16.214a1.914 1.914 0 0 0 1.636 -2.87l-8.106 -13.536a1.914 1.914 0 0 0 -3.274 0" /><path d="M12 16h.01" /></symbol><symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M5 12l14 0" /><path d="M5 12l6 6" /><path d="M5 12l6 -6" /></symbol><symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12l14 0" /><path d="M13 18l6 -6" /><path d="M13 6l6 6" /></symbol><symbol id="i-calendar-event" viewBox="0 0 24 24"><path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" /><path d="M16 3l0 4" /><path d="M8 3l0 4" /><path d="M4 11l16 0" /><path d="M8 15h2v2h-2l0 -2" /></symbol><symbol id="i-camera" viewBox="0 0 24 24"><path d="M5 7h1a2 2 0 0 0 2 -2a1 1 0 0 1 1 -1h6a1 1 0 0 1 1 1a2 2 0 0 0 2 2h1a2 2 0 0 1 2 2v9a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-9a2 2 0 0 1 2 -2" /><path d="M9 13a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /></symbol><symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12l5 5l10 -10" /></symbol><symbol id="i-clipboard-check" viewBox="0 0 24 24"><path d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" /><path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" /><path d="M9 14l2 2l4 -4" /></symbol><symbol id="i-clock" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" /><path d="M12 7v5l3 3" /></symbol><symbol id="i-cloud-storm" viewBox="0 0 24 24"><path d="M7 18a4.6 4.4 0 0 1 0 -9a5 4.5 0 0 1 11 2h1a3.5 3.5 0 0 1 0 7h-1" /><path d="M13 14l-2 4l3 0l-2 4" /></symbol><symbol id="i-download" viewBox="0 0 24 24"><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2 -2v-2" /><path d="M7 11l5 5l5 -5" /><path d="M12 4l0 12" /></symbol><symbol id="i-droplet" viewBox="0 0 24 24"><path d="M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0c2.602 -2.105 3.262 -5.708 1.566 -8.546l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546" /></symbol><symbol id="i-home" viewBox="0 0 24 24"><path d="M5 12l-2 0l9 -9l9 9l-2 0" /><path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /><path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></symbol><symbol id="i-ladder" viewBox="0 0 24 24"><path d="M8 3v18" /><path d="M16 3v18" /><path d="M8 14h8" /><path d="M8 10h8" /><path d="M8 6h8" /><path d="M8 18h8" /></symbol><symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" /><path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" /></symbol><symbol id="i-menu-2" viewBox="0 0 24 24"><path d="M4 6l16 0" /><path d="M4 12l16 0" /><path d="M4 18l16 0" /></symbol><symbol id="i-message" viewBox="0 0 24 24"><path d="M8 9h8" /><path d="M8 13h6" /><path d="M18 4a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-5l-5 3v-3h-2a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3h12" /></symbol><symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" /></symbol><symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 21v-16a2 2 0 0 1 2 -2h10a2 2 0 0 1 2 2v16l-3 -2l-2 2l-2 -2l-2 2l-2 -2l-3 2m4 -14h6m-6 4h6m-2 4h2" /></symbol><symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M11.46 20.846a12 12 0 0 1 -7.96 -14.846a12 12 0 0 0 8.5 -3a12 12 0 0 0 8.5 3a12 12 0 0 1 -.09 7.06" /><path d="M15 19l2 2l4 -4" /></symbol><symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 16 0l-16 0" /><path d="M12 12v6a2 2 0 0 0 4 0" /></symbol></svg>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="sample-notice" role="note" aria-label="About this sample site"><div class="wrap"><span><strong>Sample site.</strong> Wexley Roofing is a made-up company. Kip Ragsdale built this as a portfolio example, and bookings are not sent anywhere.</span><a class="sn-link" href="index.html">Back to the website</a></div></div>
+
+<div class="office-bar on-slate">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Wexley Roofing home"><svg viewBox="0 0 40 30" aria-hidden="true"><path d="M3 17 L20 4 L37 17" fill="none" stroke="currentColor" stroke-width="4.4" stroke-linejoin="miter" stroke-linecap="square"/><path d="M10 26.5 L20 18.5 L30 26.5" fill="none" stroke="oklch(52% 0.155 36)" stroke-width="4.4" stroke-linejoin="miter" stroke-linecap="square"/></svg><span class="brand-name"><b>WEXLEY</b><span>Roofing, Huntsville</span></span></a>
+    <span class="office-tag">Office</span>
+    <a class="back" href="index.html"><svg class="icon" aria-hidden="true"><use href="#i-arrow-left"/></svg><span>Back to the website</span></a>
+  </div>
+</div>
+<main id="main" class="office" data-owner>
+  <div class="wrap">
+    <div class="demo-banner" role="note">
+      <svg class="icon" aria-hidden="true"><use href="#i-alert-triangle"/></svg>
+      <div>
+        <p><b>Demonstration.</b> This is what the Wexley office would see when a booking comes in from the website. The three drafts below are written in your browser from the booking, standing in for an AI assistant.</p>
+        <p>The point: the AI drafts, the owner checks every number, and nothing goes out without a person approving it. Here nothing goes out at all.</p>
+      </div>
+    </div>
+    <p class="sample-flag" data-sample-flag hidden>No booking from you in this browser yet, so this is a made-up sample. <a href="index.html#book">Book one on the home page</a> and come back to see yours.</p>
+    <div class="office-head">
+      <div>
+        <h1 data-o-title>New booking</h1>
+        <p data-o-meta></p>
+      </div>
+      <span class="waiting" data-o-waiting aria-live="polite">3 drafts need your OK</span>
+    </div>
+
+    <div class="office-grid">
+      <div class="o-job">
+        <section class="panel" aria-labelledby="job-h">
+          <div class="panel-pad">
+            <h2 id="job-h">The booking</h2>
+            <dl class="job-dl" data-job></dl>
+          </div>
+        </section>
+      </div>
+      <div class="o-side">
+        <section class="panel" aria-labelledby="q-h">
+          <div class="panel-pad">
+            <h2 id="q-h">Questions the drafts couldn't answer</h2>
+            <ul class="qlist" data-questions></ul>
+          </div>
+        </section>
+        <section class="panel" aria-labelledby="log-h">
+          <div class="panel-pad">
+            <h2 id="log-h">Activity</h2>
+            <ol class="log" data-log aria-live="polite"></ol>
+          </div>
+          <div class="office-tools">
+            <button type="button" class="btn btn-ghost btn-sm" data-o-reset>Reset the drafts</button>
+            <button type="button" class="btn btn-ghost btn-sm" data-o-clear>Clear my booking</button>
+          </div>
+        </section>
+      </div>
+
+      <div class="o-drafts">
+        <section class="draft" aria-labelledby="dt-h">
+          <div class="draft-head">
+            <div><p class="draft-kind" data-t-kind>Draft 1 of 3</p><h2 id="dt-h">Confirm the visit</h2></div>
+            <span class="chip" data-chip="text">Needs your OK</span>
+          </div>
+          <div class="draft-body">
+            <label class="visually-hidden" for="draft-msg">Confirmation message draft</label>
+            <textarea class="sms" id="draft-msg" aria-describedby="draft-msg-count"></textarea>
+            <p class="count" id="draft-msg-count" data-t-count></p>
+            <fieldset class="checkset" data-t-checks>
+              <legend>Check before it goes out</legend>
+            </fieldset>
+          </div>
+          <div class="draft-foot">
+            <button type="button" class="btn btn-primary" data-t-approve disabled>Approve and send</button>
+            <p class="status" data-t-status aria-live="polite"></p>
+          </div>
+        </section>
+
+        <section class="draft" aria-labelledby="dq-h">
+          <div class="draft-head">
+            <div><p class="draft-kind" data-q-kind>Draft 2 of 3</p><h2 id="dq-h" data-q-title>Quote</h2></div>
+            <span class="chip" data-chip="quote">Needs your OK</span>
+          </div>
+          <div class="draft-body">
+            <ul class="flags" data-q-flags aria-label="Flags on this draft"></ul>
+            <table class="quote">
+              <caption class="visually-hidden">Draft quote line items. Tick Checked on each line after you have checked its numbers.</caption>
+              <thead><tr><th scope="col">Item</th><th scope="col">Qty</th><th scope="col">Each</th><th scope="col" class="r">Total</th><th scope="col"><span class="visually-hidden">Checked by you</span></th></tr></thead>
+              <tbody data-q-body></tbody>
+            </table>
+            <div class="q-foot">
+              <b>Draft total</b><span class="q-sum" data-q-sum aria-live="polite"></span>
+              <p class="q-range" data-q-range></p>
+            </div>
+          </div>
+          <div class="draft-foot">
+            <button type="button" class="btn btn-primary" data-q-approve disabled>Approve quote</button>
+            <span class="progress-txt" data-q-progress aria-live="polite"></span>
+            <p class="status" data-q-status aria-live="polite"></p>
+          </div>
+        </section>
+
+        <section class="draft" aria-labelledby="df-h">
+          <div class="draft-head">
+            <div><p class="draft-kind">Draft 3 of 3. Reminder for you</p><h2 id="df-h">Follow up if there's no reply</h2></div>
+            <span class="chip" data-chip="follow">Needs your OK</span>
+          </div>
+          <div class="draft-body">
+            <p class="follow-text">If <span data-f-name></span> hasn't answered two days after the quote goes out (<b data-f-when></b>, if you send it the day of the inspection), you get a reminder with this check-in text ready to send:</p>
+            <label class="visually-hidden" for="draft-follow">Follow-up text draft</label>
+            <textarea class="sms" id="draft-follow" rows="3"></textarea>
+          </div>
+          <div class="draft-foot">
+            <button type="button" class="btn btn-primary" data-f-approve>Set the reminder</button>
+            <p class="status" data-f-status aria-live="polite"></p>
+          </div>
+        </section>
+      </div>
+    </div>
+  </div>
+</main>
+<footer class="site-footer on-slate" style="padding-block:var(--s-6)">
+  <div class="wrap">
+    <div class="foot-sample" style="margin:0;border:0;padding:0">
+      <p>Owner view demonstration on a sample website for a made-up company, built by Kip Ragsdale as a portfolio example. Nothing on this page is sent, scheduled or saved anywhere except this browser.</p>
+      <p><a href="index.html">Back to the website</a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/site.js"></script>
+<script src="assets/owner.js"></script>
+</body>
+</html>
